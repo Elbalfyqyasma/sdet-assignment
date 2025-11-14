@@ -39,7 +39,6 @@ public class Deal {
     @Column(name = "amount", nullable = false)
 	private BigDecimal amount;
     
-    @CreationTimestamp
-    @Column(name = "creation_date", updatable = false)
+    @Column(name = "deal_timestamp", nullable = false)
     private Instant dealTimestamp;
 }

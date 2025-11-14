@@ -78,4 +78,10 @@ public class DealServiceImpl implements DealService {
     }
 
 
+	@Override
+	public void saveDeal(Deal deal) {
+         dealRepository.save(deal);		
+	}
+
+
 }

@@ -9,4 +9,5 @@ public interface DealService {
 
 	Deal importDeal(DealDto dto);
 	List<Object> importBatch (List<DealDto> deals);
+	void saveDeal(Deal deal);
 }
